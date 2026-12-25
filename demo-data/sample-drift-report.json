@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-26T00:00:00Z",
+  "region": "ap-south-1",
+  "summary": {
+    "desired_count": 6,
+    "live_count": 8,
+    "findings_count": 3,
+    "critical": 1,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "findings": [
+    {
+      "severity": "CRITICAL",
+      "kind": "OPEN_INGRESS_RULE",
+      "resource_id": "sg-0a91bc44",
+      "resource_type": "aws_security_group",
+      "detail": "Public 0.0.0.0/0 ingress on ports 22-22 (app-sg)"
+    },
+    {
+      "severity": "HIGH",
+      "kind": "MISSING_IN_AWS",
+      "resource_id": "i-0712e99a",
+      "resource_type": "aws_instance",
+      "detail": "Resource exists in Terraform state but was deleted or not found in AWS."
+    },
+    {
+      "severity": "MEDIUM",
+      "kind": "ATTRIBUTE_DRIFT",
+      "resource_id": "i-0441c812",
+      "resource_type": "aws_instance",
+      "detail": "instance_type drifted: tf=t3.micro, aws=t3.small"
+    }
+  ]
+}

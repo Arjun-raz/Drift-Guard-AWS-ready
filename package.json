@@ -1,0 +1,7 @@
+{
+  "name": "driftguard-aws",
+  "private": true,
+  "scripts": {
+    "build": "echo static-build-ok"
+  }
+}
